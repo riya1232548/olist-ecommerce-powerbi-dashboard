@@ -1,0 +1,7 @@
+{
+  "name": "Olist Navy",
+  "dataColors": ["#0B2545", "#13A89E", "#3E6A9E", "#8DA9C4", "#5FD0C5", "#A8B2BF", "#1D4E89", "#D0D7E2"],
+  "background": "#FFFFFF",
+  "foreground": "#0B2545",
+  "tableAccent": "#0B2545"
+}
